@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SIT Nagpur</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f8fafc;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #0f172a;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(to right, #0f172a, #1e3a8a);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero p {
+    margin-top: 10px;
+}
+
+/* Sections */
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Cards */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    margin: 15px;
+    padding: 20px;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* Footer */
+footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <h2>SIT Nagpur</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+    <h1>Welcome to SIT Nagpur</h1>
+    <p>Shaping Future Engineers & Professionals</p>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2>About Us</h2>
+    <p>SIT Nagpur is a premier institution providing quality education, modern infrastructure, and excellent career opportunities for students.</p>
+</section>
+
+<!-- Courses -->
+<section id="courses">
+    <h2>Our Courses</h2>
+    <div class="container">
+        <div class="card">
+            <h3>BCA</h3>
+            <p>Computer Applications program</p>
+        </div>
+        <div class="card">
+            <h3>BBA</h3>
+            <p>Business Administration program</p>
+        </div>
+        <div class="card">
+            <h3>BSc IT</h3>
+            <p>Information Technology program</p>
+        </div>
+    </div>
+</section>
+
+<!-- Facilities -->
+<section id="facilities">
+    <h2>Facilities</h2>
+    <div class="container">
+        <div class="card">
+            <h3>Library</h3>
+            <p>Modern digital and physical library</p>
+        </div>
+        <div class="card">
+            <h3>Laboratories</h3>
+            <p>Advanced computer and science labs</p>
+        </div>
+        <div class="card">
+            <h3>Sports</h3>
+            <p>Indoor and outdoor sports facilities</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: sitnagpur@email.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 SIT Nagpur</p>
+</footer>
+
+</body>
+</html>
